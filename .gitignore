@@ -1,0 +1,18 @@
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.quant-watch/
+.env
+*.sqlite3*
+*.db
+*.pid
+*.log
+.DS_Store
+
+# Local deployment configuration and generated frontend
+/deploy/env.dev
+/deploy/env.beta
+/frontend/dist/
